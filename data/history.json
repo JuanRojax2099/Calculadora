@@ -1,0 +1,602 @@
+[
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 21:51:32",
+    "timestamp": 1776135092.273367
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-13 22:04:47",
+    "timestamp": 1776135887.132939
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-13 23:38:42",
+    "timestamp": 1776141522.72551
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-13 23:41:48",
+    "timestamp": 1776141708.220504
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:42:38",
+    "timestamp": 1776141758.981809
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:42:58",
+    "timestamp": 1776141778.676134
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:43:14",
+    "timestamp": 1776141794.886978
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:46:26",
+    "timestamp": 1776141986.514585
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:46:40",
+    "timestamp": 1776142000.471113
+  },
+  {
+    "function": "∫ (√x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:46:58",
+    "timestamp": 1776142018.647124
+  },
+  {
+    "function": "∫ (√x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:47:28",
+    "timestamp": 1776142048.24691
+  },
+  {
+    "function": "∫ (2x)(x² + 1) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:47:55",
+    "timestamp": 1776142075.383262
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-13 23:48:14",
+    "timestamp": 1776142094.920257
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-14 00:15:26",
+    "timestamp": 1776143726.100629
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-14 00:20:42",
+    "timestamp": 1776144042.433548
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-14 00:28:43",
+    "timestamp": 1776144523.48348
+  },
+  {
+    "function": "))∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-14 00:28:52",
+    "timestamp": 1776144532.566984
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-14 00:36:26",
+    "timestamp": 1776144986.593936
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-14 01:03:52",
+    "timestamp": 1776146632.751276
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-14 01:04:31",
+    "timestamp": 1776146671.408564
+  },
+  {
+    "function": "∫(3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 09:52:50",
+    "timestamp": 1776696770.559782
+  },
+  {
+    "function": "∫ (3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:03:44",
+    "timestamp": 1776697424.818764
+  },
+  {
+    "function": "∫ (3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:11:46",
+    "timestamp": 1776697906.568221
+  },
+  {
+    "function": "∫ (3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:12:28",
+    "timestamp": 1776697948.548633
+  },
+  {
+    "function": "∫ (3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:15:18",
+    "timestamp": 1776698118.230572
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:19:40",
+    "timestamp": 1776698380.911376
+  },
+  {
+    "function": "∫ (3x + 5) dx",
+    "type": "Automático",
+    "date": "2026-04-20 10:26:27",
+    "timestamp": 1776698787.386669
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-20 11:22:57",
+    "timestamp": 1776702177.240406
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 11:23:26",
+    "timestamp": 1776702206.761739
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-20 17:47:03",
+    "timestamp": 1776725223.84141
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 17:49:58",
+    "timestamp": 1776725398.770576
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 17:54:58",
+    "timestamp": 1776725698.957995
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 18:06:15",
+    "timestamp": 1776726375.466901
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 18:12:00",
+    "timestamp": 1776726720.179048
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 18:18:45",
+    "timestamp": 1776727125.891254
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 18:32:05",
+    "timestamp": 1776727925.456728
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 20:30:50",
+    "timestamp": 1776735050.437877
+  },
+  {
+    "function": "∫x²dx",
+    "type": "Automático",
+    "date": "2026-04-20 23:18:19",
+    "timestamp": 1776745099.592753
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 23:18:31",
+    "timestamp": 1776745111.719317
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-20 23:18:40",
+    "timestamp": 1776745120.807966
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-20 23:18:50",
+    "timestamp": 1776745130.814804
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-21 09:37:43",
+    "timestamp": 1776782263.767579
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-21 09:38:03",
+    "timestamp": 1776782283.174128
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-21 09:38:12",
+    "timestamp": 1776782292.785252
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-21 09:38:29",
+    "timestamp": 1776782309.124179
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-21 10:18:24",
+    "timestamp": 1776784704.560089
+  },
+  {
+    "function": "∫ (2x² + 3x - 1) dx",
+    "type": "Automático",
+    "date": "2026-04-21 10:18:40",
+    "timestamp": 1776784720.565348
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-21 10:19:12",
+    "timestamp": 1776784752.687112
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-21 10:40:56",
+    "timestamp": 1776786056.815033
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-21 10:54:07",
+    "timestamp": 1776786847.094503
+  },
+  {
+    "function": "∫ (5x⁴ - 2x² + x) dx",
+    "type": "Automático",
+    "date": "2026-04-21 10:54:54",
+    "timestamp": 1776786894.753586
+  },
+  {
+    "function": "∫ (2x)(x² + 1) dx",
+    "type": "Automático",
+    "date": "2026-04-21 10:55:05",
+    "timestamp": 1776786905.49178
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-22 07:12:30",
+    "timestamp": 1776859950.425689
+  },
+  {
+    "function": "∫ (√x) dx",
+    "type": "Automático",
+    "date": "2026-04-22 07:13:21",
+    "timestamp": 1776860001.128036
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-04-22 09:12:41",
+    "timestamp": 1776867161.578332
+  },
+  {
+    "function": "∫ (x² + 1)/(x) dx",
+    "type": "Automático",
+    "date": "2026-04-22 09:13:45",
+    "timestamp": 1776867225.300978
+  },
+  {
+    "function": "∫ (2x)(x² + 1) dx",
+    "type": "Automático",
+    "date": "2026-04-23 14:20:48",
+    "timestamp": 1776972048.092638
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 09:57:21",
+    "timestamp": 1779634641.016819
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:04:43",
+    "timestamp": 1779635083.986911
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:07:53",
+    "timestamp": 1779635273.759308
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:08:56",
+    "timestamp": 1779635336.098457
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:10:54",
+    "timestamp": 1779635454.406411
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:12:01",
+    "timestamp": 1779635521.16818
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:13:46",
+    "timestamp": 1779635626.938236
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-24 10:16:09",
+    "timestamp": 1779635769.929463
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 11:03:00",
+    "timestamp": 1779984180.656421
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 11:03:39",
+    "timestamp": 1779984219.499729
+  },
+  {
+    "function": "5^9/6**2",
+    "type": "Automático",
+    "date": "2026-05-28 11:05:09",
+    "timestamp": 1779984309.48132
+  },
+  {
+    "function": "5^9+6**2",
+    "type": "Automático",
+    "date": "2026-05-28 11:05:25",
+    "timestamp": 1779984325.536428
+  },
+  {
+    "function": "5**9+6**2",
+    "type": "Automático",
+    "date": "2026-05-28 11:05:42",
+    "timestamp": 1779984342.662886
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 11:18:29",
+    "timestamp": 1779985109.996691
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 11:22:16",
+    "timestamp": 1779985336.136126
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 11:30:28",
+    "timestamp": 1779985828.377839
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 14:37:17",
+    "timestamp": 1779997037.411835
+  },
+  {
+    "function": "5^9/6**2",
+    "type": "Automático",
+    "date": "2026-05-28 14:37:41",
+    "timestamp": 1779997061.009148
+  },
+  {
+    "function": "5^9/6**2",
+    "type": "Automático",
+    "date": "2026-05-28 14:38:13",
+    "timestamp": 1779997093.831046
+  },
+  {
+    "function": "8/7*7x",
+    "type": "Automático",
+    "date": "2026-05-28 14:59:09",
+    "timestamp": 1779998349.630348
+  },
+  {
+    "function": "8/7*7x",
+    "type": "Automático",
+    "date": "2026-05-28 14:59:17",
+    "timestamp": 1779998357.998128
+  },
+  {
+    "function": "8/7*7x",
+    "type": "Automático",
+    "date": "2026-05-28 14:59:29",
+    "timestamp": 1779998369.243972
+  },
+  {
+    "function": "8x/12+7x",
+    "type": "Automático",
+    "date": "2026-05-28 15:02:39",
+    "timestamp": 1779998559.350725
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 15:08:17",
+    "timestamp": 1779998897.124393
+  },
+  {
+    "function": "x**2 + 3*x + 2",
+    "type": "Automático",
+    "date": "2026-05-28 15:08:59",
+    "timestamp": 1779998939.330077
+  },
+  {
+    "function": "x**2 + 3*x + 2y",
+    "type": "Automático",
+    "date": "2026-05-28 15:09:06",
+    "timestamp": 1779998946.44728
+  },
+  {
+    "function": "x**2 + 3*x + 2y",
+    "type": "Automático",
+    "date": "2026-05-28 15:09:10",
+    "timestamp": 1779998950.101783
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:15:29",
+    "timestamp": 1780002929.566224
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:16:22",
+    "timestamp": 1780002982.661089
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:16:28",
+    "timestamp": 1780002988.597478
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:20:18",
+    "timestamp": 1780003218.61544
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:20:41",
+    "timestamp": 1780003241.36778
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:20:52",
+    "timestamp": 1780003252.969497
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:20:57",
+    "timestamp": 1780003257.911345
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:21:02",
+    "timestamp": 1780003262.020215
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:21:08",
+    "timestamp": 1780003268.662248
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:21:21",
+    "timestamp": 1780003281.775622
+  },
+  {
+    "function": "5/3x+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:21:33",
+    "timestamp": 1780003293.19911
+  },
+  {
+    "function": "(5/3x)+8x+4**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:22:23",
+    "timestamp": 1780003343.044208
+  },
+  {
+    "function": "(5/3x)+8x+4x**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:22:39",
+    "timestamp": 1780003359.303657
+  },
+  {
+    "function": "(5/3x)+8x+4x**2",
+    "type": "Automático",
+    "date": "2026-05-28 16:22:48",
+    "timestamp": 1780003368.922135
+  },
+  {
+    "function": "2/(8x+5)",
+    "type": "Automático",
+    "date": "2026-05-29 08:43:45",
+    "timestamp": 1780062225.860098
+  },
+  {
+    "function": "2/(8x+9)",
+    "type": "Automático",
+    "date": "2026-05-29 08:52:39",
+    "timestamp": 1780062759.685747
+  }
+]
